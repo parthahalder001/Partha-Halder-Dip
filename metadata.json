@@ -1,0 +1,8 @@
+{
+  "name": "Univerce Chat Pro",
+  "description": "A feature-rich AI chat application powered by Univerce, featuring streaming responses, image analysis, and a sleek, modern UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
